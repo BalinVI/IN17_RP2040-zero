@@ -1,0 +1,7 @@
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/_deps/picotool/picotool
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/_deps/picotool/picotoolTargets.cmake
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/_deps/picotool/picotoolTargets-release.cmake
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/_deps/picotool/picotoolConfig.cmake
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/_deps/picotool/picotoolConfigVersion.cmake
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/_deps/picotool/enc_bootloader.elf
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/_deps/picotool/enc_bootloader_mbedtls.elf

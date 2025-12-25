@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/_deps/picotool-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

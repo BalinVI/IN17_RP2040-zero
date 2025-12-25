@@ -1,0 +1,14 @@
+# Target labels
+ picotoolBuild
+# Source files and their labels
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/CMakeFiles/picotoolBuild
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/CMakeFiles/picotoolBuild.rule
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/CMakeFiles/picotoolBuild-complete.rule
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
+/home/bve/Documents/In17Prog/IN17_RP2040-zero/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule
